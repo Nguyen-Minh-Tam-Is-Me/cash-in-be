@@ -1,0 +1,5 @@
+discovery:
+  multicast:
+    group: 230.0.0.1
+    port: 4450
+  announceIntervalMs: 1000
